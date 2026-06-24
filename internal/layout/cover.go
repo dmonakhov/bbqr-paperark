@@ -157,11 +157,12 @@ func renderRestore(cf *coverFlow, level string, uniqueParts int) {
 	case "medium":
 		cf.text("How to restore", 11, 0)
 		cf.wrapped("You need a Coldcard Q (with QR scanner) and the 12-word backup passphrase "+
-			"set when this paper was made. The passphrase is NOT printed here.", 9, 0)
+			"set when this paper was made. The passphrase is NOT printed here."+
+			"NOTE! Coldcard should has no active seed phrase", 9, 0)
 		cf.gap(2)
 		steps := []string{
 			"1. Power on the Coldcard Q and enter your PIN.",
-			"2. From the main menu, press the QR scan key.",
+			"2. From the main menu, Import existing->Scan QR code",
 			fmt.Sprintf("3. Scan the QR codes in any order. It stops when all %d parts are received; duplicate scans are ignored.", uniqueParts),
 			"4. Enter the 12-word backup passphrase (lowercase, BIP-39 English).",
 			"5. Confirm the wallet fingerprint and approve; the device reboots with the seed restored.",
