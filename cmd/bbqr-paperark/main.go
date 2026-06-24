@@ -79,7 +79,7 @@ func cmdEncode(args []string) int {
 	noSelfTest := fs.Bool("no-self-test", false, "skip the decode-back verification of the rendered QR codes")
 	restoreDesc := fs.String("restore-desc", "medium", "cover restore detail: none|min|medium|full")
 	noteLines := fs.Int("note-lines", 6, "blank ruled handwriting lines on the cover")
-	nrCopies := fs.Int("nr-copies", 1, "print each part N times (shuffled) for redundancy")
+	nrCopies := fs.Int("nr-copies", 2, "print each part N times (shuffled) for redundancy")
 	var notes stringSlice
 	fs.Var(&notes, "note", "printed note on the cover (repeatable)")
 	pos := parseInterspersed(fs, args)
