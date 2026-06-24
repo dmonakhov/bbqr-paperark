@@ -1,3 +1,22 @@
+# WHY ?
+Coldcard Q is a perfect airgap secret storage device, thanks to [SeedVault](https://coldcard.com/docs/temporary-seeds/#seed-vault)
+[Secure notes/Passwords](https://coldcard.com/docs/secure_notes/) features.
+It is much safer than standard phone password storage apps, which makes it perfect
+for storing important but rarely accessed secrets like
+- Inheritance instructions
+- Disaster recovery codes for accounts recovery (email, cloud account, etc)
+
+The only disadvantage of airgap secret storage is that user themselfs is responsible
+for backup maintenance. Standard practice of engraving master seed on a steel plate
+no longer works because CC state is more complicate than just master seed, so
+[full backup](https://github.com/Coldcard/firmware/blob/master/docs/backup-files.md)
+is required. Currently the only native backup medium available for Coldcard is microSD
+cards. Even high quality SLC card has lifeexpectancy up to 10years, which may be not
+enouth. That is why I created bbqr-paperark, which allow to use paper as an
+archive medium. Paper gives use at 30+ years of storage guarantee and allow to
+implement [the 3-2-1 backup strategy](https://www.backblaze.com/blog/the-3-2-1-backup-strategy/)
+with two medium types, SDCard + paper backup.
+
 # bbqr-paperark
 
 Turn a Coldcard `.7z` encrypted backup into a deterministic, print-ready **PDF**
