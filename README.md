@@ -73,6 +73,21 @@ columns, and module size: `--max-version` is an upper bound, and the tool caps
 below it as needed (it prints a note when it does). At the default 3 columns /
 0.6 mm that ceiling is v20.
 
+## Example
+
+A worked example lives in [`examples/`](examples/):
+
+- `backup.7z` - a real Coldcard (Testnet) backup
+- `backup.paperark.pdf` - the printable BBQr sheet produced by `encode`
+- `backup.paperark.bbqr.txt` - the ground-truth sidecar (one BBQr part per line)
+
+Its 12-word backup password is:
+
+    pitch sheriff father soap satoshi hazard coil inch cook lumber funny rifle
+
+This is a throwaway Testnet seed published only as an example - never send real
+funds to it.
+
 ## Properties
 
 - **Decode-back self-test**: before writing anything, the encoder renders each

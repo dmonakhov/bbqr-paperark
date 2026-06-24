@@ -3,3 +3,7 @@
 *.out
 *.paperark.pdf
 *.bbqr.txt
+
+# but keep the worked example artifacts
+!examples/*.paperark.pdf
+!examples/*.bbqr.txt
